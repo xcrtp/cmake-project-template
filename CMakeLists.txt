@@ -83,7 +83,7 @@ if(${CMAKE_PROJECT_NAME}_BUILD_TESTS)
 endif()
 
 # Add examples subdirectory if examples are enabled
-if(${CMAKE_PROJECT_NAME}_EXAMPLES)
+if(${CMAKE_PROJECT_NAME}_BUILD_EXAMPLES)
     add_subdirectory(examples)
 endif()
 
